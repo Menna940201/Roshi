@@ -1,0 +1,28 @@
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large language models
+*.gguf
+*.bin
+
+# Original PDF documents
+data/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+
+vectorstores/
